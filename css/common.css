@@ -1,0 +1,267 @@
+/* Margin - 전체 */
+.m-0 {
+  margin: 0;
+}
+.m-10 {
+  margin: 10px;
+}
+.m-20 {
+  margin: 20px;
+}
+.m-30 {
+  margin: 30px;
+}
+.m-40 {
+  margin: 40px;
+}
+.m-50 {
+  margin: 50px;
+}
+.m-60 {
+  margin: 60px;
+}
+.m-70 {
+  margin: 70px;
+}
+.m-80 {
+  margin: 80px;
+}
+.m-90 {
+  margin: 90px;
+}
+.m-100 {
+  margin: 100px;
+}
+
+/* Margin Top - 위쪽 */
+.mt-0 {
+  margin-top: 0;
+}
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+.mt-40 {
+  margin-top: 40px;
+}
+.mt-50 {
+  margin-top: 50px;
+}
+.mt-60 {
+  margin-top: 60px;
+}
+.mt-70 {
+  margin-top: 70px;
+}
+.mt-80 {
+  margin-top: 80px;
+}
+.mt-90 {
+  margin-top: 90px;
+}
+.mt-100 {
+  margin-top: 100px;
+}
+
+/* Margin Bottom - 아래쪽 */
+.mb-0 {
+  margin-bottom: 0;
+}
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-20 {
+  margin-bottom: 20px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+.mb-40 {
+  margin-bottom: 40px;
+}
+.mb-50 {
+  margin-bottom: 50px;
+}
+.mb-60 {
+  margin-bottom: 60px;
+}
+.mb-70 {
+  margin-bottom: 70px;
+}
+.mb-80 {
+  margin-bottom: 80px;
+}
+.mb-90 {
+  margin-bottom: 90px;
+}
+.mb-100 {
+  margin-bottom: 100px;
+}
+
+/* Margin Left - 왼쪽 */
+.ml-0 {
+  margin-left: 0;
+}
+.ml-10 {
+  margin-left: 10px;
+}
+.ml-20 {
+  margin-left: 20px;
+}
+.ml-30 {
+  margin-left: 30px;
+}
+.ml-40 {
+  margin-left: 40px;
+}
+.ml-50 {
+  margin-left: 50px;
+}
+.ml-60 {
+  margin-left: 60px;
+}
+.ml-70 {
+  margin-left: 70px;
+}
+.ml-80 {
+  margin-left: 80px;
+}
+.ml-90 {
+  margin-left: 90px;
+}
+.ml-100 {
+  margin-left: 100px;
+}
+
+/* Margin Right - 오른쪽 */
+.mr-0 {
+  margin-right: 0;
+}
+.mr-10 {
+  margin-right: 10px;
+}
+.mr-20 {
+  margin-right: 20px;
+}
+.mr-30 {
+  margin-right: 30px;
+}
+.mr-40 {
+  margin-right: 40px;
+}
+.mr-50 {
+  margin-right: 50px;
+}
+.mr-60 {
+  margin-right: 60px;
+}
+.mr-70 {
+  margin-right: 70px;
+}
+.mr-80 {
+  margin-right: 80px;
+}
+.mr-90 {
+  margin-right: 90px;
+}
+.mr-100 {
+  margin-right: 100px;
+}
+
+/* Margin X - 좌우 */
+.mx-0 {
+  margin-inline: 0;
+}
+.mx-10 {
+  margin-inline: 10px;
+}
+.mx-20 {
+  margin-inline: 20px;
+}
+.mx-30 {
+  margin-inline: 30px;
+}
+.mx-40 {
+  margin-inline: 40px;
+}
+.mx-50 {
+  margin-inline: 50px;
+}
+.mx-60 {
+  margin-inline: 60px;
+}
+.mx-70 {
+  margin-inline: 70px;
+}
+.mx-80 {
+  margin-inline: 80px;
+}
+.mx-90 {
+  margin-inline: 90px;
+}
+.mx-100 {
+  margin-inline: 100px;
+}
+
+/* Margin Y - 상하 */
+.my-0 {
+  margin-block: 0;
+}
+.my-10 {
+  margin-block: 10px;
+}
+.my-20 {
+  margin-block: 20px;
+}
+.my-30 {
+  margin-block: 30px;
+}
+.my-40 {
+  margin-block: 40px;
+}
+.my-50 {
+  margin-block: 50px;
+}
+.my-60 {
+  margin-block: 60px;
+}
+.my-70 {
+  margin-block: 70px;
+}
+.my-80 {
+  margin-block: 80px;
+}
+.my-90 {
+  margin-block: 90px;
+}
+.my-100 {
+  margin-block: 100px;
+}
+
+/* Margin Auto */
+.m-auto {
+  margin: auto;
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.my-auto {
+  margin-block: auto;
+}
+.mt-auto {
+  margin-top: auto;
+}
+.mb-auto {
+  margin-bottom: auto;
+}
+.ml-auto {
+  margin-left: auto;
+}
+.mr-auto {
+  margin-right: auto;
+}
