@@ -1,13 +1,14 @@
 const header = document.querySelector(".header");
 const gnb = document.querySelector(".gnb");
 
-// let myAge =30;
-// myAge =32;
-// const myGender ="female";
+// let myAge = 30;
+// myAge = 32;
+// const myGender = "male";
+// myGender = "female";
 
 gnb.addEventListener("mouseenter", () => {
   header.classList.add("active");
-  // alert("마우스올라왔음");
+  //alert("마우스 올라왔음");
 });
 
 gnb.addEventListener("mouseleave", () => {
@@ -21,31 +22,25 @@ window.addEventListener("scroll", () => {
     header.classList.remove("on");
   }
 });
-const languageBtn = document.querySelector(".btn-language");
+const btnLanguage = document.querySelector(".btn-language");
 const language = document.querySelector(".language");
 
-languageBtn.addEventListener("click", () => {
+btnLanguage.addEventListener("click", () => {
   language.classList.toggle("on");
 });
 
-const videos = document.querySelectorAll(".section02 .video-box video");
+// for (let i = 0; i < 3; i++) {
+//   console.log(i);
+//   videos[i].addEventListener("mouseenter", () => {
+//     videos[i].play();
+//   });
+//   videos[i].addEventListener("mouseleave", () => {
+//     videos[i].pause();
+//   });
+// }
 
-videos.forEach((video) => {
-  const videoBox = video.closest(".video-box");
+// const videos = document.querySelectorAll(".section02 .video-box video");
 
-  // 음소거 설정 (hover 재생을 위해)
-  video.muted = true;
-
-  // 마우스를 올리면 재생
-  videoBox.addEventListener("mouseenter", () => {
-    video.play();
-  });
-
-  // 마우스를 내리면 일시정지
-  videoBox.addEventListener("mouseleave", () => {
-    video.pause();
-  });
-});
 const familyBtn = document.querySelector(".family-btn");
 const familyList = document.querySelector(".family-list");
 
