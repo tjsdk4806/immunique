@@ -22,6 +22,7 @@
     <link rel="stylesheet" href="../css/layout.css" />
     <script src="../js/main.js" async="defer"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=9fa68c496dd22337f6d09a4ce7c45139&libraries=services"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
@@ -192,81 +193,96 @@
           </ul>
         </div>
         <div class="info-box">
-          <h2 class="heading02">Pipeline</h2>
+          <div class="title-slider">
+            <div class="swiper-wrapper">
+              <h2 class="heading02 swiper-slide">Pipeline</h2>
+              <h2 class="heading02 swiper-slide">
+                Regenerative <br />
+                Medicine
+              </h2>
+            </div>
+          </div>
           <div class="txt-box">
-            <h3 class="heading03">3대 플랫폼 기반의 파이프라인</h3>
-            <p class="desc">
-              이뮤니크는 PRIME-NK, IMMUNOKINE,<br />
-              AUTO-Treg 중심으로 항암 치료 이후 회복,<br />
-              정밀 면역 조절, 면역 관용 회복을 아우르는<br />
-              치료 파이프라인을 구축하고 있습니다.
-            </p>
-            <a href="" class="btn btn-more">자세히 보기</a>
+            <div class="txt-slider">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <h3 class="heading03">3대 플랫폼 기반의 파이프라인</h3>
+                  <p class="desc">
+                    이뮤니크는 <strong>PRIME-NK, IMMUNOKINE,</strong><br />
+                    <strong>AUTO-Treg</strong> 중심으로 항암 치료 이후 회복,<br />
+                    정밀 면역 조절, 면역 관용 회복을 아우르는<br />
+                    치료 파이프라인을 구축하고 있습니다.
+                  </p>
+                  <a href="" class="btn btn-more">자세히 보기</a>
+                </div>
+                <div class="swiper-slide">
+                  <h3 class="heading03">면역세포 기반 재생의료 상용화</h3>
+                  <p class="desc">
+                    면역세포 기반 재생의료 트랙을 통해 <br />
+                    임상 적용 가능한 치료 패키지를 구축하고 <br />
+                    해외 파트너십을 통해 임상 데이터를 축적합니다.
+                  </p>
+                  <a href="" class="btn btn-more">자세히 보기</a>
+                </div>
+              </div>
+            </div>
             <div class="navigation">
               <button class="btn-prev"><span class="material-symbols-outlined">chevron_left</span></button>
               <button class="btn-next"><span class="material-symbols-outlined">chevron_right</span></button>
             </div>
           </div>
         </div>
-        <div class="rolling-txt">
-          <div>Immune Resilience for Longevity</div>
-          <div>Immune Resilience for Longevity</div>
-        </div>
+      </div>
+      <div class="rolling-txt">
+        <div>Immune Resilience for Longevity</div>
+        <div>Immune Resilience for Longevity</div>
       </div>
     </section>
     <section class="section04">
       <div class="container">
-        <div class="heading">
-          <p class="category">PR</p>
-          <h2>이뮤니크의 주요 소식과 성과를 전합니다.</h2>
+        <div class="title-box">
+          <h2 class="heading02">PR</h2>
+          <p>이뮤니크의 주요 소식과 성과를 전합니다.</p>
         </div>
-        <div class="list">
-          <ul>
+        <div class="notice">
+          <ul class="list">
             <li>
-              <a href="">
-                <span class="date">2026.03.30</span>
-                <span class="type notice">Notice</span>
-                <p class="title">제5기 결산공고</p>
-                <span class="arrow material-symbols-outlined">arrow_forward</span>
-              </a>
+              <span class="date">2026.03.30</span>
+              <span class="sticker notice">Notice</span>
+              <a href="" class="title"><span>제5기 결산공고</span></a>
+              <a href="" class="arrow"><span class="arrow material-symbols-outlined">arrow_forward</span></a>
             </li>
             <li>
-              <a href="">
-                <span class="date">2025.09.09</span>
-                <span class="type news">News</span>
-                <p class="title">이대목동병원, 이뮤니크와 업무협약 체결</p>
-                <span class="arrow material-symbols-outlined">arrow_forward</span>
-              </a>
+              <span class="date">2025.09.09</span>
+              <span class="sticker news">News</span>
+              <a href="" class="title"><span class="title">이대목동병원, 이뮤니크와 업무협약 체결</span></a>
+              <a href="" class="arrow"><span class="arrow material-symbols-outlined">arrow_forward</span></a>
             </li>
             <li>
-              <a href="">
-                <span class="date">2025.08.01</span>
-                <span class="type notice">Notice</span>
-                <p class="title">제3자배정 유상증자(신주발행) 공고 8/1</p>
-                <span class="arrow material-symbols-outlined">arrow_forward</span>
-              </a>
+              <span class="date">2025.08.01</span>
+              <span class="sticker notice">Notice</span>
+              <a href="" class="title"><span>제3자배정 유상증자(신주발행) 공고 8/1</span></a>
+              <a href="" class="arrow"><span class="arrow material-symbols-outlined">arrow_forward</span></a>
             </li>
             <li>
-              <a href="">
-                <span class="date">2025.03.28</span>
-                <span class="type notice">Notice</span>
-                <p class="title">제4기 결산공고</p>
-                <span class="arrow material-symbols-outlined">arrow_forward</span>
-              </a>
+              <span class="date">2025.03.28</span>
+              <span class="sticker notice">Notice</span>
+              <a href="" class="title"><span>제4기 결산공고</span></a>
+              <a href="" class="arrow"><span class="arrow material-symbols-outlined">arrow_forward</span></a>
             </li>
             <li>
-              <a href="">
-                <span class="date">2024.06.14</span>
-                <span class="type news">News</span>
-                <p class="title">이뮤니크, '조절 T세포 신약' 부문으로 '바이오대상'</p>
-                <span class="arrow material-symbols-outlined">arrow_forward</span>
-              </a>
+              <span class="date">2024.06.14</span>
+              <span class="sticker news">News</span>
+              <a href="" class="title"><span>이뮤니크, '조절 T세포 신약' 부문으로 '바이오대상'</span></a>
+              <a href="" class="arrow"><span class="arrow material-symbols-outlined">arrow_forward</span></a>
             </li>
           </ul>
         </div>
       </div>
     </section>
-
+    <section class="section05">
+      <div class="map"></div>
+    </section>
     <footer class="footer">
       <div class="container">
         <div class="footer-top">
@@ -291,19 +307,12 @@
             </div>
           </div>
         </div>
-
         <div class="footer-bottom">
-          <div class="copyright">
-            <p>Copyright © 2026 IMMUNIQUE.</p>
-            <p>ALL RIGHTS RESERVED DESIGNED BY DESIGNPIXEL.</p>
-          </div>
-
           <div class="family-site">
             <button type="button" class="family-btn">
               <span>Family Site</span>
               <span class="material-symbols-outlined">keyboard_arrow_down</span>
             </button>
-
             <div class="family-list">
               <a href="" target="_blank">메디포스트</a>
               <a href="" target="_blank">셀트리 제대혈은행</a>
@@ -336,6 +345,64 @@
           nextEl: ".section03 .btn-next ",
           prevEl: ".section03 .btn-prev",
         },
+      });
+      const titleSlider = new Swiper(".section03 .title-slider", {
+        effect: "fade",
+        fadeEffect: {
+          crossFade: true,
+        },
+        loop: true,
+        navigation: {
+          nextEl: ".section03 .btn-next ",
+          prevEl: ".section03 .btn-prev",
+        },
+      });
+      const txtSlider = new Swiper(".section03 .txt-slider", {
+        effect: "fade",
+        fadeEffect: {
+          crossFade: true,
+        },
+        loop: true,
+        navigation: {
+          nextEl: ".section03 .btn-next ",
+          prevEl: ".section03 .btn-prev",
+        },
+      });
+    </script>
+    <script>
+      const container = document.querySelector(".map"); //지도를 담을 영역의 DOM 레퍼런스
+      const options = {
+        //지도를 생성할 때 필요한 기본 옵션
+        center: new kakao.maps.LatLng(33.450701, 126.570667), //지도의 중심좌표.
+        level: 3, //지도의 레벨(확대, 축소 정도)
+      };
+
+      const map = new kakao.maps.Map(container, options); //지도 생성 및 객체 리턴
+
+      // 주소-좌표 변환 객체를 생성합니다
+      var geocoder = new kakao.maps.services.Geocoder();
+
+      // 주소로 좌표를 검색합니다
+      geocoder.addressSearch("경기도 파주시 청석로300", function (result, status) {
+        // 정상적으로 검색이 완료됐으면
+        if (status === kakao.maps.services.Status.OK) {
+          var coords = new kakao.maps.LatLng(result[0].y, result[0].x);
+
+          // 결과값으로 받은 위치를 마커로 표시합니다
+          var marker = new kakao.maps.Marker({
+            map: map,
+            position: coords,
+          });
+
+          // 인포윈도우로 장소에 대한 설명을 표시합니다
+          var infowindow = new kakao.maps.InfoWindow({
+            content: '<div style="width:150px;text-align:center;padding:6px 0;">우리집</div>',
+          });
+          infowindow.open(map, marker);
+
+          // 지도의 중심을 결과값으로 받은 위치로 이동시킵니다
+          map.setCenter(coords);
+        }
       });
     </script>
   </body>
